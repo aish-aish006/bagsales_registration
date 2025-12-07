@@ -1,0 +1,6 @@
+# Ignore config file with credentials
+config.php
+
+# Ignore XAMPP/system files
+.DS_Store
+Thumbs.db
